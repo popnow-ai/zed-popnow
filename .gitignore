@@ -1,0 +1,5 @@
+/target
+/node_modules
+/extension.wasm
+/grammars
+.DS_Store

@@ -1,0 +1,6 @@
+{
+  // Your PopNow API key (starts with "sk-popnow-").
+  // Create a key with an optional spend cap at:
+  //   https://popnow.ai/api/console/keys
+  "popnow_api_key": ""
+}
